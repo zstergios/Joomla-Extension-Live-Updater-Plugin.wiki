@@ -1,4 +1,4 @@
-Welcome to the Joomla Extension Live Updater Plugin wiki!
+Welcome to the **J! Extension Live Updater Plugin (for Paid & Free extensions)** wiki!
 
 [Install](https://web-expert.gr/clients/dl.php?type=d&id=116) this plugin to permit the One-Click Automatic updates via Joomla Adminstartor Dashboard for third party extensions!
 
