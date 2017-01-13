@@ -8,7 +8,7 @@ Runs only on update, so does not effect your site speed.
 
 I read this article (How to provide live updates for extensions in Joomla?) before some months but each company have to create a unique plugin to accomplish to offer live updates for (commercial) extensions. I think it's insane for every third-party developer to create a system plugin only for that reason. I'm developer but I'm webmaster too and I use some extensions too, but really I don't want to have a dosen of plugins installed on my backend, that's why I'm sharing this Universal Live Updater plugin.
 
-For Developers:
+## For Developers:
 
 It's free and always will be. You can use only one plugin for ALL of your extensions!
 
@@ -35,8 +35,8 @@ For more advanced checks we added a new event (onUpdateBeforePackageDownload) is
 
 Read the documentation for more details. It's too easy! Actually does not require any extra coding for your extension!
 
-[Documentation Download](https://www.web-expert.gr/clients/dl.php?type=d&id=117)
+## [Documentation Download](https://www.web-expert.gr/clients/dl.php?type=d&id=117)
 
-Links
+## Links
 Info: https://www.web-expert.gr/en/joomla-extensions/item/104-joomla-extension-live-updater-plugin
 Forum: https://forum.joomla.org/viewtopic.php?f=715&t=945311
