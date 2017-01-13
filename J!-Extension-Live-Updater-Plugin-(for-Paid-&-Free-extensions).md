@@ -1,12 +1,12 @@
 Welcome to the Joomla Extension Live Updater Plugin wiki!
 
-Install this plugin to permit the One-Click Automatic updates via Joomla Adminstartor Dashboard for third party extensions!
+[Install](https://web-expert.gr/clients/dl.php?type=d&id=116) this plugin to permit the One-Click Automatic updates via Joomla Adminstartor Dashboard for third party extensions!
 
 Install it and forget it.
 Runs only on update, so does not effect your site speed.
 
 
-I read this artcile (How to provide live updates for extensions in Joomla?) before some months but each company have to create a unique plugin to accomplish to offer live updates for (commercial) extensions. I think it's insane for every third-party developer to create a system plugin only for that reason. I'm developer but I'm webmaster too and I use some extensions too, but really I don't want to have a dosen of plugins installed on my backend, that's why I'm sharing this Universal Live Updater plugin.
+I read this article (How to provide live updates for extensions in Joomla?) before some months but each company have to create a unique plugin to accomplish to offer live updates for (commercial) extensions. I think it's insane for every third-party developer to create a system plugin only for that reason. I'm developer but I'm webmaster too and I use some extensions too, but really I don't want to have a dosen of plugins installed on my backend, that's why I'm sharing this Universal Live Updater plugin.
 
 For Developers:
 
